@@ -1,0 +1,265 @@
+[gd_scene format=3 uid="uid://cqjaju8of1ow5"]
+
+[ext_resource type="PackedScene" uid="uid://lqci0e5o73un" path="res://rooms/room_template.tscn" id="1_amktb"]
+[ext_resource type="Material" uid="uid://cnmd56eynnliv" path="res://materials/wobble_text.tres" id="2_raw8r"]
+[ext_resource type="LabelSettings" uid="uid://b7kfff1akqti2" path="res://game_text.tres" id="3_c3lxf"]
+[ext_resource type="Texture2D" uid="uid://bruxl6n7686hd" path="res://assets/present.png" id="4_2wo5j"]
+[ext_resource type="Texture2D" uid="uid://daodcqqr1diy6" path="res://assets/snow.png" id="5_ocrvv"]
+[ext_resource type="PackedScene" uid="uid://cor6nyleu2i1t" path="res://room_assets/objectSpawn/object_spawner.tscn" id="6_khc0l"]
+[ext_resource type="Texture2D" uid="uid://drvk8iv075erb" path="res://doge games icon.png" id="7_tx2dk"]
+
+[node name="Room9" unique_id=662420718 instance=ExtResource("1_amktb")]
+
+[node name="PlayerSpawn" parent="." index="3" unique_id=540999347]
+position = Vector2(2, 139)
+
+[node name="LevelName" parent="." index="6" unique_id=1524730433]
+text = "the end"
+
+[node name="LevelName2" type="Label" parent="." index="7" unique_id=760182348]
+texture_filter = 1
+texture_repeat = 1
+material = ExtResource("2_raw8r")
+offset_left = -321.0
+offset_top = -250.0
+offset_right = 348.0
+offset_bottom = -178.0
+theme_override_font_sizes/font_size = 1
+text = "thanks for playing"
+label_settings = ExtResource("3_c3lxf")
+horizontal_alignment = 1
+
+[node name="LevelName3" type="Label" parent="." index="8" unique_id=1891541670]
+texture_filter = 1
+texture_repeat = 1
+material = ExtResource("2_raw8r")
+offset_left = -321.0
+offset_top = -186.0
+offset_right = 348.0
+offset_bottom = -114.0
+theme_override_font_sizes/font_size = 1
+text = "game by dogge"
+label_settings = ExtResource("3_c3lxf")
+horizontal_alignment = 1
+
+[node name="Present" type="Sprite2D" parent="BackgroundAssets" parent_id_path=PackedInt32Array(764762599) index="0" unique_id=449163377]
+position = Vector2(-615, 276)
+texture = ExtResource("4_2wo5j")
+
+[node name="Present2" type="Sprite2D" parent="BackgroundAssets" parent_id_path=PackedInt32Array(764762599) index="1" unique_id=393869607]
+position = Vector2(-336, 276)
+texture = ExtResource("4_2wo5j")
+
+[node name="Present3" type="Sprite2D" parent="BackgroundAssets" parent_id_path=PackedInt32Array(764762599) index="2" unique_id=1034482296]
+position = Vector2(-68, 276)
+texture = ExtResource("4_2wo5j")
+
+[node name="Present4" type="Sprite2D" parent="BackgroundAssets" parent_id_path=PackedInt32Array(764762599) index="3" unique_id=1719132205]
+position = Vector2(603, 287)
+texture = ExtResource("4_2wo5j")
+
+[node name="Snow" type="CanvasGroup" parent="." index="14" unique_id=585267118]
+
+[node name="Snow" type="Sprite2D" parent="Snow" index="0" unique_id=512409096]
+position = Vector2(41, 310)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow2" type="Sprite2D" parent="Snow" index="1" unique_id=1130298250]
+position = Vector2(81, 310)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow3" type="Sprite2D" parent="Snow" index="2" unique_id=182102155]
+position = Vector2(129, 310)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow4" type="Sprite2D" parent="Snow" index="3" unique_id=654802342]
+position = Vector2(174, 310)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow5" type="Sprite2D" parent="Snow" index="4" unique_id=350267586]
+position = Vector2(222, 310)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow6" type="Sprite2D" parent="Snow" index="5" unique_id=542369903]
+position = Vector2(268, 310)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow7" type="Sprite2D" parent="Snow" index="6" unique_id=1534168603]
+position = Vector2(322, 308)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow8" type="Sprite2D" parent="Snow" index="7" unique_id=995343001]
+position = Vector2(367, 308)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow9" type="Sprite2D" parent="Snow" index="8" unique_id=747254092]
+position = Vector2(395, 312)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow10" type="Sprite2D" parent="Snow" index="9" unique_id=1489039378]
+position = Vector2(438, 310)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow11" type="Sprite2D" parent="Snow" index="10" unique_id=1069945692]
+position = Vector2(477, 309)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow12" type="Sprite2D" parent="Snow" index="11" unique_id=221899470]
+position = Vector2(523, 311)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow13" type="Sprite2D" parent="Snow" index="12" unique_id=953893504]
+position = Vector2(572, 313)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow14" type="Sprite2D" parent="Snow" index="13" unique_id=449711388]
+position = Vector2(572, 313)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow15" type="Sprite2D" parent="Snow" index="14" unique_id=40417584]
+position = Vector2(622, 313)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow16" type="Sprite2D" parent="Snow" index="15" unique_id=843302251]
+position = Vector2(676, 312)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow17" type="Sprite2D" parent="Snow" index="16" unique_id=888069041]
+position = Vector2(707, 315)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow18" type="Sprite2D" parent="Snow" index="17" unique_id=581699802]
+position = Vector2(-690, 310)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow19" type="Sprite2D" parent="Snow" index="18" unique_id=1061990672]
+position = Vector2(-650, 310)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow20" type="Sprite2D" parent="Snow" index="19" unique_id=58564998]
+position = Vector2(-602, 310)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow21" type="Sprite2D" parent="Snow" index="20" unique_id=1723662993]
+position = Vector2(-557, 310)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow22" type="Sprite2D" parent="Snow" index="21" unique_id=1638780567]
+position = Vector2(-509, 310)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow23" type="Sprite2D" parent="Snow" index="22" unique_id=1969087982]
+position = Vector2(-463, 310)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow24" type="Sprite2D" parent="Snow" index="23" unique_id=395030381]
+position = Vector2(-409, 308)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow25" type="Sprite2D" parent="Snow" index="24" unique_id=141729083]
+position = Vector2(-364, 308)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow26" type="Sprite2D" parent="Snow" index="25" unique_id=1367617474]
+position = Vector2(-336, 312)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow27" type="Sprite2D" parent="Snow" index="26" unique_id=88851348]
+position = Vector2(-293, 310)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow28" type="Sprite2D" parent="Snow" index="27" unique_id=1559559131]
+position = Vector2(-254, 309)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow29" type="Sprite2D" parent="Snow" index="28" unique_id=1886733013]
+position = Vector2(-208, 311)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow30" type="Sprite2D" parent="Snow" index="29" unique_id=1060688269]
+position = Vector2(-159, 313)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow31" type="Sprite2D" parent="Snow" index="30" unique_id=502583367]
+position = Vector2(-159, 313)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow32" type="Sprite2D" parent="Snow" index="31" unique_id=669697814]
+position = Vector2(-109, 313)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow33" type="Sprite2D" parent="Snow" index="32" unique_id=1620441373]
+position = Vector2(-55, 312)
+texture = ExtResource("5_ocrvv")
+
+[node name="Snow34" type="Sprite2D" parent="Snow" index="33" unique_id=622944858]
+position = Vector2(-16, 315)
+texture = ExtResource("5_ocrvv")
+
+[node name="ObjectSpawner" parent="." index="15" unique_id=577679724 node_paths=PackedStringArray("spawn_position") instance=ExtResource("6_khc0l")]
+position = Vector2(-5, -542)
+time = 0.9
+spawn_position = [NodePath("Marker2D"), NodePath("Marker2D2"), NodePath("Marker2D3"), NodePath("Marker2D4"), NodePath("Marker2D5"), NodePath("Marker2D6"), NodePath("Marker2D7"), NodePath("Marker2D8"), NodePath("Marker2D9"), NodePath("Marker2D10"), NodePath("Marker2D11"), NodePath("Marker2D12"), NodePath("Marker2D13"), NodePath("Marker2D14"), NodePath("Marker2D15"), NodePath("Marker2D16"), NodePath("Marker2D17"), NodePath("Marker2D18"), NodePath("Marker2D19")]
+object_to_spawn = "res://room_assets/snowflake/snowflake.tscn"
+
+[node name="Marker2D" type="Marker2D" parent="ObjectSpawner" index="1" unique_id=782639022]
+position = Vector2(-664, 25)
+
+[node name="Marker2D2" type="Marker2D" parent="ObjectSpawner" index="2" unique_id=1750833909]
+position = Vector2(-515, 54)
+
+[node name="Marker2D3" type="Marker2D" parent="ObjectSpawner" index="3" unique_id=1419131638]
+position = Vector2(-406, 25)
+
+[node name="Marker2D4" type="Marker2D" parent="ObjectSpawner" index="4" unique_id=852447127]
+position = Vector2(-608, 52)
+
+[node name="Marker2D5" type="Marker2D" parent="ObjectSpawner" index="5" unique_id=892816337]
+position = Vector2(-371, 65)
+
+[node name="Marker2D6" type="Marker2D" parent="ObjectSpawner" index="6" unique_id=1573707864]
+position = Vector2(-298, 38)
+
+[node name="Marker2D7" type="Marker2D" parent="ObjectSpawner" index="7" unique_id=1035813268]
+position = Vector2(-213, 66)
+
+[node name="Marker2D12" type="Marker2D" parent="ObjectSpawner" index="8" unique_id=686463827]
+position = Vector2(141, 27)
+
+[node name="Marker2D13" type="Marker2D" parent="ObjectSpawner" index="9" unique_id=1685248876]
+position = Vector2(207, 70)
+
+[node name="Marker2D14" type="Marker2D" parent="ObjectSpawner" index="10" unique_id=338877855]
+position = Vector2(306, 25)
+
+[node name="Marker2D15" type="Marker2D" parent="ObjectSpawner" index="11" unique_id=1956194101]
+position = Vector2(364, 70)
+
+[node name="Marker2D16" type="Marker2D" parent="ObjectSpawner" index="12" unique_id=101469756]
+position = Vector2(433, 42)
+
+[node name="Marker2D17" type="Marker2D" parent="ObjectSpawner" index="13" unique_id=880642332]
+position = Vector2(499, 76)
+
+[node name="Marker2D18" type="Marker2D" parent="ObjectSpawner" index="14" unique_id=78927079]
+position = Vector2(559, 40)
+
+[node name="Marker2D19" type="Marker2D" parent="ObjectSpawner" index="15" unique_id=1706265370]
+position = Vector2(651, 87)
+
+[node name="Marker2D8" type="Marker2D" parent="ObjectSpawner" index="16" unique_id=1555306551]
+position = Vector2(-145, 34)
+
+[node name="Marker2D9" type="Marker2D" parent="ObjectSpawner" index="17" unique_id=771408622]
+position = Vector2(-74, 75)
+
+[node name="Marker2D10" type="Marker2D" parent="ObjectSpawner" index="18" unique_id=1127072581]
+position = Vector2(11, 44)
+
+[node name="Marker2D11" type="Marker2D" parent="ObjectSpawner" index="19" unique_id=853762996]
+position = Vector2(82, 73)
+
+[node name="DogeGamesIcon" type="Sprite2D" parent="." index="16" unique_id=1215637823]
+position = Vector2(696, 373)
+scale = Vector2(0.13203102, 0.11266647)
+texture = ExtResource("7_tx2dk")
