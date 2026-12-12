@@ -1,0 +1,7 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://b7kfff1akqti2"]
+
+[ext_resource type="FontFile" uid="uid://d4lksh2mc3sxk" path="res://messyhand.ttf" id="1_cbgrn"]
+
+[resource]
+font = ExtResource("1_cbgrn")
+font_size = 72

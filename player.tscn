@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://dl041fdshmthf"]
+
+[ext_resource type="Script" uid="uid://p7axrqbnivou" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="Texture2D" uid="uid://c6vygg7atvp2q" path="res://assets/da_player_walking.png" id="2_onrkg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hqtel"]
+size = Vector2(41, 92)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sweqy"]
+atlas = ExtResource("2_onrkg")
+region = Rect2(0, 256, 88, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2hs0m"]
+atlas = ExtResource("2_onrkg")
+region = Rect2(88, 256, 88, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hqtel"]
+atlas = ExtResource("2_onrkg")
+region = Rect2(264, 0, 88, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1jxqw"]
+atlas = ExtResource("2_onrkg")
+region = Rect2(176, 256, 88, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_onrkg"]
+atlas = ExtResource("2_onrkg")
+region = Rect2(0, 0, 88, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i3pqv"]
+atlas = ExtResource("2_onrkg")
+region = Rect2(88, 0, 88, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sweqy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sweqy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2hs0m")
+}],
+"loop": true,
+"name": &"death",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hqtel")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1jxqw")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_onrkg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i3pqv")
+}],
+"loop": true,
+"name": &"walking",
+"speed": 6.0
+}]
+
+[node name="Player" type="CharacterBody2D" unique_id=134035254 groups=["Player"]]
+z_index = 2
+script = ExtResource("1_onrkg")
+
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=279079192]
+position = Vector2(3.5, 18)
+shape = SubResource("RectangleShape2D_hqtel")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1661954816]
+sprite_frames = SubResource("SpriteFrames_sweqy")
+animation = &"jump"
+autoplay = "idle"
+
+[node name="walk" type="Timer" parent="." unique_id=976004791]
+wait_time = 0.15
+autostart = true
+
+[connection signal="timeout" from="walk" to="." method="_on_walk_timeout"]
