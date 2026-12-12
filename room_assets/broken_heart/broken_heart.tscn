@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://g1squdy2kmcj"]
+
+[ext_resource type="Texture2D" uid="uid://b60qotb0o7su5" path="res://assets/broken heart.png" id="2_w3c2s"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r2sag"]
+atlas = ExtResource("2_w3c2s")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ckn4n"]
+atlas = ExtResource("2_w3c2s")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6m52v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r2sag")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ckn4n")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_swien"]
+size = Vector2(42, 31)
+
+[node name="BrokenHeart" type="StaticBody2D" unique_id=350019001 groups=["LevelObjects"]]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1327875419]
+z_index = 11
+sprite_frames = SubResource("SpriteFrames_6m52v")
+autoplay = "default"
+frame_progress = 0.6459459
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1688453925]
+position = Vector2(2, 5.5)
+shape = SubResource("RectangleShape2D_swien")

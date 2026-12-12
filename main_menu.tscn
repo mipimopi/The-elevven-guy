@@ -1,0 +1,128 @@
+[gd_scene format=3 uid="uid://m43xdncq4jab"]
+
+[ext_resource type="Script" uid="uid://bk00421ktty5b" path="res://main_menu.gd" id="1_0o4t1"]
+[ext_resource type="Material" uid="uid://cnmd56eynnliv" path="res://materials/wobble_text.tres" id="1_7vrkn"]
+[ext_resource type="Texture2D" uid="uid://cl617utcmqjxm" path="res://assets/background_frame_1.png" id="1_dy7ct"]
+[ext_resource type="Texture2D" uid="uid://bon561cxqhmxs" path="res://assets/background_frame_2.png" id="2_0o4t1"]
+[ext_resource type="Texture2D" uid="uid://dvg2opk7jupgo" path="res://assets/main_menu.png" id="2_fu7sn"]
+[ext_resource type="Texture2D" uid="uid://3ov3fl0vtwrt" path="res://assets/play_button.png" id="3_fu7sn"]
+[ext_resource type="FontFile" uid="uid://d4lksh2mc3sxk" path="res://messyhand.ttf" id="3_nlkkf"]
+[ext_resource type="LabelSettings" uid="uid://b7kfff1akqti2" path="res://game_text.tres" id="4_qe12f"]
+[ext_resource type="Texture2D" uid="uid://dokjvwufwyb7i" path="res://assets/play_button_hover.png" id="6_8qtwp"]
+[ext_resource type="Texture2D" uid="uid://ciq1eaxdns7w" path="res://assets/play_button_presed.png" id="6_qe12f"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0k4wn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_dy7ct")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_0o4t1")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 2.0
+}]
+
+[sub_resource type="LabelSettings" id="LabelSettings_dy7ct"]
+font = ExtResource("3_nlkkf")
+font_size = 37
+font_color = Color(0.7539839, 0.75398386, 0.75398386, 1)
+
+[node name="MainMenu" type="CanvasLayer" unique_id=1759087474]
+script = ExtResource("1_0o4t1")
+
+[node name="Screen" type="Control" parent="." unique_id=1180114157]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Screen" unique_id=1998623350]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.2509804, 0.32941177, 0.44705883, 1)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Screen" unique_id=1372972801]
+position = Vector2(960, 540)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_0k4wn")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.8138473
+
+[node name="TextureRect" type="TextureRect" parent="Screen" unique_id=1135831530]
+material = ExtResource("1_7vrkn")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_fu7sn")
+
+[node name="Credits" type="Control" parent="Screen" unique_id=1276634835]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label2" type="Label" parent="Screen/Credits" unique_id=1185951065]
+material = ExtResource("1_7vrkn")
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -419.0
+offset_top = 102.0
+offset_right = -24.0
+offset_bottom = 140.0
+grow_horizontal = 0
+text = "For mfg gambler's jam"
+label_settings = SubResource("LabelSettings_dy7ct")
+
+[node name="Label" type="Label" parent="Screen/Credits" unique_id=2008147727]
+material = ExtResource("1_7vrkn")
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -542.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = 96.0
+grow_horizontal = 0
+text = "Made by dogge"
+label_settings = ExtResource("4_qe12f")
+
+[node name="Play" type="TextureButton" parent="Screen" unique_id=1036923986]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -513.0
+offset_top = -141.0
+offset_right = -132.0
+offset_bottom = 246.0
+grow_horizontal = 0
+grow_vertical = 2
+focus_mode = 0
+texture_normal = ExtResource("3_fu7sn")
+texture_pressed = ExtResource("6_qe12f")
+texture_hover = ExtResource("6_8qtwp")
+texture_disabled = ExtResource("3_fu7sn")
+texture_focused = ExtResource("3_fu7sn")
+
+[connection signal="pressed" from="Screen/Play" to="." method="_on_play_pressed"]

@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://cc4h5o8d0krcj"]
+
+[ext_resource type="Script" uid="uid://d3lwg6ue8yxe4" path="res://room_assets/coin/coin.gd" id="1_7un0i"]
+[ext_resource type="Material" uid="uid://cnmd56eynnliv" path="res://materials/wobble_text.tres" id="2_hi42l"]
+[ext_resource type="Texture2D" uid="uid://bexejkoheqafh" path="res://assets/coin.png" id="2_jois0"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hi42l"]
+atlas = ExtResource("2_jois0")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_atdji"]
+atlas = ExtResource("2_jois0")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rmcbf"]
+atlas = ExtResource("2_jois0")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yal15"]
+atlas = ExtResource("2_jois0")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1fqm1"]
+atlas = ExtResource("2_jois0")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pqw2o"]
+atlas = ExtResource("2_jois0")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p3jq6"]
+atlas = ExtResource("2_jois0")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6f0lk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hi42l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_atdji")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rmcbf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yal15")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1fqm1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pqw2o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p3jq6")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 6.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ig2na"]
+size = Vector2(32, 34)
+
+[node name="Coin" type="Area2D" unique_id=1609941367]
+script = ExtResource("1_7un0i")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=458529833]
+material = ExtResource("2_hi42l")
+sprite_frames = SubResource("SpriteFrames_6f0lk")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.2677315
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1050789491]
+shape = SubResource("RectangleShape2D_ig2na")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

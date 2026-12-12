@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://bgjxy3t6ef4ya"]
+
+[ext_resource type="Script" uid="uid://dqbppwi3fdm3h" path="res://room_assets/button/button.gd" id="1_6di3s"]
+[ext_resource type="Texture2D" uid="uid://d2b37ft6vxvtb" path="res://assets/buttons.png" id="2_s2nml"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vm56q"]
+atlas = ExtResource("2_s2nml")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_68uis"]
+atlas = ExtResource("2_s2nml")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_m8mx6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vm56q")
+}],
+"loop": true,
+"name": &"normal",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_68uis")
+}],
+"loop": true,
+"name": &"pressed",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x770p"]
+size = Vector2(69, 34)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rjys3"]
+size = Vector2(114, 14)
+
+[node name="Button" type="Area2D" unique_id=281683308]
+script = ExtResource("1_6di3s")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1148373246]
+sprite_frames = SubResource("SpriteFrames_m8mx6")
+animation = &"normal"
+autoplay = "normal"
+frame_progress = 0.28279996
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1270212143]
+position = Vector2(-4.5, 26)
+shape = SubResource("RectangleShape2D_x770p")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1950486824]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1682881238]
+position = Vector2(-3, 56)
+shape = SubResource("RectangleShape2D_rjys3")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

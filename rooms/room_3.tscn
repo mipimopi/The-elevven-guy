@@ -1,0 +1,252 @@
+[gd_scene format=3 uid="uid://du3cyppi1sf7j"]
+
+[ext_resource type="PackedScene" uid="uid://lqci0e5o73un" path="res://rooms/room_template.tscn" id="1_ugu2v"]
+[ext_resource type="Texture2D" uid="uid://c53c1bt2vts1r" path="res://assets/backgrounds/rombus.png" id="2_5ql8f"]
+[ext_resource type="PackedScene" uid="uid://cc4h5o8d0krcj" path="res://room_assets/coin/coin.tscn" id="3_mi4eo"]
+[ext_resource type="PackedScene" uid="uid://bjvfktkknao0o" path="res://room_assets/ladder.tscn" id="4_2r27u"]
+[ext_resource type="PackedScene" uid="uid://bopc460qh8gml" path="res://room_assets/ground/ground.tscn" id="5_7j5ef"]
+[ext_resource type="Texture2D" uid="uid://d3vxpgjpba7ac" path="res://assets/exit_door.png" id="6_sti2h"]
+[ext_resource type="PackedScene" uid="uid://dab5pfietl38y" path="res://room_assets/next_room/next_room.tscn" id="7_0v5my"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_suwb7"]
+size = Vector2(55, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_52qvr"]
+size = Vector2(114, 246)
+
+[node name="Room3" unique_id=662420718 instance=ExtResource("1_ugu2v")]
+
+[node name="BackgroundColor" parent="." index="0" unique_id=649296548]
+color = Color(0.79, 0.7059967, 0.56090003, 1)
+
+[node name="Background" parent="." index="1" unique_id=493383117]
+modulate = Color(0.7882353, 0.7058824, 0.56078434, 1)
+texture = ExtResource("2_5ql8f")
+movement_direction = Vector2(0, 1)
+
+[node name="PlayerSpawn" parent="." index="3" unique_id=540999347]
+position = Vector2(607, -263)
+
+[node name="RoomWalls" parent="." index="5" unique_id=966759414]
+modulate = Color(0.87, 0.65946, 0.29579997, 1)
+
+[node name="LevelName" parent="." index="6" unique_id=1524730433]
+text = "money"
+
+[node name="Coin" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="0" unique_id=1609941367 instance=ExtResource("3_mi4eo")]
+position = Vector2(452, -259)
+
+[node name="Coin2" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="1" unique_id=1047305146 instance=ExtResource("3_mi4eo")]
+position = Vector2(377, -259)
+
+[node name="Coin3" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="2" unique_id=326457970 instance=ExtResource("3_mi4eo")]
+position = Vector2(301, -259)
+
+[node name="Coin4" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="3" unique_id=775606386 instance=ExtResource("3_mi4eo")]
+position = Vector2(212, -259)
+
+[node name="Coin5" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="4" unique_id=408468238 instance=ExtResource("3_mi4eo")]
+position = Vector2(118, -259)
+
+[node name="Coin6" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="5" unique_id=750693694 instance=ExtResource("3_mi4eo")]
+position = Vector2(19, -259)
+
+[node name="Coin7" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="6" unique_id=1130355144 instance=ExtResource("3_mi4eo")]
+position = Vector2(-72, -259)
+
+[node name="Coin8" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="7" unique_id=1142929675 instance=ExtResource("3_mi4eo")]
+position = Vector2(-205, -259)
+
+[node name="Coin9" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="8" unique_id=1320496752 instance=ExtResource("3_mi4eo")]
+position = Vector2(-301, -259)
+
+[node name="Coin10" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="9" unique_id=1824543316 instance=ExtResource("3_mi4eo")]
+position = Vector2(-398, -259)
+
+[node name="Coin11" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="10" unique_id=242698677 instance=ExtResource("3_mi4eo")]
+position = Vector2(-498, -259)
+
+[node name="Coin12" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="11" unique_id=28618950 instance=ExtResource("3_mi4eo")]
+position = Vector2(-393, 151)
+
+[node name="Coin13" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="12" unique_id=1449362742 instance=ExtResource("3_mi4eo")]
+position = Vector2(-161, 65)
+
+[node name="Coin14" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="13" unique_id=1460727886 instance=ExtResource("3_mi4eo")]
+position = Vector2(-112, 65)
+
+[node name="Coin15" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="14" unique_id=1046105179 instance=ExtResource("3_mi4eo")]
+position = Vector2(194, 52)
+
+[node name="Coin16" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="15" unique_id=65665219 instance=ExtResource("3_mi4eo")]
+position = Vector2(30, 147)
+
+[node name="Coin17" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="16" unique_id=276915457 instance=ExtResource("3_mi4eo")]
+position = Vector2(193, -3)
+
+[node name="Coin18" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="17" unique_id=1967384553 instance=ExtResource("3_mi4eo")]
+position = Vector2(195, -51)
+
+[node name="Coin19" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="18" unique_id=1091339386 instance=ExtResource("3_mi4eo")]
+position = Vector2(190, -105)
+
+[node name="Coin20" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="19" unique_id=1937838879 instance=ExtResource("3_mi4eo")]
+position = Vector2(30, 215)
+
+[node name="Coin21" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="20" unique_id=519118392 instance=ExtResource("3_mi4eo")]
+position = Vector2(32, 287)
+
+[node name="Coin22" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="21" unique_id=2002771725 instance=ExtResource("3_mi4eo")]
+position = Vector2(-384, -61)
+
+[node name="Coin23" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="22" unique_id=1171139152 instance=ExtResource("3_mi4eo")]
+position = Vector2(-332, -113)
+
+[node name="Coin33" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="23" unique_id=1751344703 instance=ExtResource("3_mi4eo")]
+position = Vector2(-536, -110)
+
+[node name="Coin34" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="24" unique_id=801590982 instance=ExtResource("3_mi4eo")]
+position = Vector2(-491, -70)
+
+[node name="Coin35" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="25" unique_id=23782833 instance=ExtResource("3_mi4eo")]
+position = Vector2(-438, -112)
+
+[node name="Coin24" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="26" unique_id=648755461 instance=ExtResource("3_mi4eo")]
+position = Vector2(172, 286)
+
+[node name="Coin25" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="27" unique_id=584091877 instance=ExtResource("3_mi4eo")]
+position = Vector2(226, 286)
+
+[node name="Coin26" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="28" unique_id=814440387 instance=ExtResource("3_mi4eo")]
+position = Vector2(275, 287)
+
+[node name="Coin27" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="29" unique_id=158968205 instance=ExtResource("3_mi4eo")]
+position = Vector2(375, 52)
+
+[node name="Coin30" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="30" unique_id=2112216192 instance=ExtResource("3_mi4eo")]
+position = Vector2(379, -1)
+
+[node name="Coin31" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="31" unique_id=606721463 instance=ExtResource("3_mi4eo")]
+position = Vector2(376, -54)
+
+[node name="Coin32" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="32" unique_id=1324344013 instance=ExtResource("3_mi4eo")]
+position = Vector2(377, -110)
+
+[node name="Coin28" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="33" unique_id=2035350927 instance=ExtResource("3_mi4eo")]
+position = Vector2(314, 52)
+
+[node name="Coin29" parent="Objects" parent_id_path=PackedInt32Array(224064234) index="34" unique_id=1096572578 instance=ExtResource("3_mi4eo")]
+position = Vector2(252, 54)
+
+[node name="Ladder3" parent="LevelObjects" parent_id_path=PackedInt32Array(786930603) index="0" unique_id=917748143 instance=ExtResource("4_2r27u")]
+offset_left = 401.0
+offset_top = 162.0
+offset_right = 465.0
+offset_bottom = 314.0
+
+[node name="StaticBody2D" type="StaticBody2D" parent="LevelObjects/Ladder3" index="0" unique_id=923252094]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LevelObjects/Ladder3/StaticBody2D" index="0" unique_id=954609049]
+position = Vector2(31.5, 4.5)
+shape = SubResource("RectangleShape2D_suwb7")
+one_way_collision = true
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="LevelObjects/Ladder3/StaticBody2D" index="1" unique_id=2030971492]
+position = Vector2(31.5, 35)
+shape = SubResource("RectangleShape2D_suwb7")
+one_way_collision = true
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="LevelObjects/Ladder3/StaticBody2D" index="2" unique_id=1055893871]
+position = Vector2(31.5, 69)
+shape = SubResource("RectangleShape2D_suwb7")
+one_way_collision = true
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="LevelObjects/Ladder3/StaticBody2D" index="3" unique_id=1677494943]
+position = Vector2(31.5, 100)
+shape = SubResource("RectangleShape2D_suwb7")
+one_way_collision = true
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="LevelObjects/Ladder3/StaticBody2D" index="4" unique_id=376636664]
+position = Vector2(31.5, 132)
+shape = SubResource("RectangleShape2D_suwb7")
+one_way_collision = true
+
+[node name="Ladder4" parent="LevelObjects" parent_id_path=PackedInt32Array(786930603) index="1" unique_id=1673471776 instance=ExtResource("4_2r27u")]
+offset_left = -563.0
+offset_top = 158.0
+offset_right = -499.0
+offset_bottom = 310.0
+
+[node name="StaticBody2D" type="StaticBody2D" parent="LevelObjects/Ladder4" index="0" unique_id=2109735717]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LevelObjects/Ladder4/StaticBody2D" index="0" unique_id=1254639937]
+position = Vector2(31.5, 4.5)
+shape = SubResource("RectangleShape2D_suwb7")
+one_way_collision = true
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="LevelObjects/Ladder4/StaticBody2D" index="1" unique_id=644021339]
+position = Vector2(31.5, 35)
+shape = SubResource("RectangleShape2D_suwb7")
+one_way_collision = true
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="LevelObjects/Ladder4/StaticBody2D" index="2" unique_id=1196461540]
+position = Vector2(31.5, 69)
+shape = SubResource("RectangleShape2D_suwb7")
+one_way_collision = true
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="LevelObjects/Ladder4/StaticBody2D" index="3" unique_id=1844041493]
+position = Vector2(31.5, 100)
+shape = SubResource("RectangleShape2D_suwb7")
+one_way_collision = true
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="LevelObjects/Ladder4/StaticBody2D" index="4" unique_id=534891529]
+position = Vector2(31.5, 132)
+shape = SubResource("RectangleShape2D_suwb7")
+one_way_collision = true
+
+[node name="Ground9" parent="Grounds" parent_id_path=PackedInt32Array(2112518072) index="0" unique_id=1817646305 instance=ExtResource("5_7j5ef")]
+modulate = Color(0.7969673, 0.59415394, 0.236866, 1)
+offset_left = 215.0
+offset_top = -171.0
+offset_right = 357.0
+offset_bottom = 27.0
+
+[node name="Ground10" parent="Grounds" parent_id_path=PackedInt32Array(2112518072) index="1" unique_id=545007022 instance=ExtResource("5_7j5ef")]
+modulate = Color(0.7969673, 0.59415394, 0.236866, 1)
+offset_left = 465.0
+offset_top = 88.0
+offset_right = 720.0
+offset_bottom = 344.0
+
+[node name="Ground" parent="Grounds" parent_id_path=PackedInt32Array(2112518072) index="2" unique_id=991341098 instance=ExtResource("5_7j5ef")]
+modulate = Color(0.7969673, 0.59415394, 0.236866, 1)
+offset_left = -569.0
+offset_top = -191.0
+offset_right = 732.0
+offset_bottom = -128.0
+
+[node name="Ground2" parent="Grounds" parent_id_path=PackedInt32Array(2112518072) index="3" unique_id=1360761252 instance=ExtResource("5_7j5ef")]
+modulate = Color(0.7969673, 0.59415394, 0.236866, 1)
+offset_left = -503.0
+offset_top = 171.0
+offset_right = -249.0
+offset_bottom = 330.0
+
+[node name="Ground8" parent="Grounds" parent_id_path=PackedInt32Array(2112518072) index="4" unique_id=2034722179 instance=ExtResource("5_7j5ef")]
+modulate = Color(0.7969673, 0.59415394, 0.236866, 1)
+offset_left = -292.0
+offset_top = 82.0
+offset_right = 7.0
+offset_bottom = 355.0
+
+[node name="ExitDoor" type="Sprite2D" parent="." index="12" unique_id=435496565]
+position = Vector2(600, 23)
+texture = ExtResource("6_sti2h")
+
+[node name="NextRoom" parent="." index="13" unique_id=393982449 instance=ExtResource("7_0v5my")]
+position = Vector2(649, 24)
+next_room = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NextRoom" index="0" unique_id=1787024327]
+position = Vector2(8, -40)
+shape = SubResource("RectangleShape2D_52qvr")

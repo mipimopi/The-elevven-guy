@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bjvfktkknao0o"]
+
+[ext_resource type="Texture2D" uid="uid://d1oiax0xglcu0" path="res://assets/ladder.png" id="1_5udx3"]
+
+[node name="Ladder" type="TextureRect" unique_id=917748143]
+offset_top = 1.0
+offset_right = 64.0
+offset_bottom = 33.0
+texture = ExtResource("1_5udx3")
+stretch_mode = 1

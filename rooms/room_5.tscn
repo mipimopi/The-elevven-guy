@@ -1,0 +1,532 @@
+[gd_scene format=3 uid="uid://7menrx374enf"]
+
+[ext_resource type="PackedScene" uid="uid://lqci0e5o73un" path="res://rooms/room_template.tscn" id="1_kvcho"]
+[ext_resource type="Texture2D" uid="uid://ct4sg1idcmi1n" path="res://assets/backgrounds/propeler.png" id="2_bcliv"]
+[ext_resource type="PackedScene" uid="uid://cspcxu1q5r6c6" path="res://room_assets/spike/spike.tscn" id="3_yh327"]
+[ext_resource type="Texture2D" uid="uid://dlolx73arenol" path="res://assets/ground.png" id="4_j4d1c"]
+[ext_resource type="Texture2D" uid="uid://d3vxpgjpba7ac" path="res://assets/exit_door.png" id="5_w4fkb"]
+[ext_resource type="PackedScene" uid="uid://bjvfktkknao0o" path="res://room_assets/ladder.tscn" id="6_mm72h"]
+[ext_resource type="Texture2D" uid="uid://bruxl6n7686hd" path="res://assets/present.png" id="6_w4fkb"]
+[ext_resource type="PackedScene" uid="uid://bopc460qh8gml" path="res://room_assets/ground/ground.tscn" id="7_52pw6"]
+[ext_resource type="Texture2D" uid="uid://daodcqqr1diy6" path="res://assets/snow.png" id="8_b2hcw"]
+[ext_resource type="PackedScene" uid="uid://dab5pfietl38y" path="res://room_assets/next_room/next_room.tscn" id="9_sq3ev"]
+[ext_resource type="PackedScene" uid="uid://cor6nyleu2i1t" path="res://room_assets/objectSpawn/object_spawner.tscn" id="10_j4d1c"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bjo2b"]
+size = Vector2(48, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gqvuy"]
+size = Vector2(95, 181)
+
+[node name="Room5" unique_id=662420718 instance=ExtResource("1_kvcho")]
+
+[node name="BackgroundColor" parent="." index="0" unique_id=649296548]
+color = Color(0.7176471, 0.78039217, 0.8745098, 1)
+
+[node name="Background" parent="." index="1" unique_id=493383117]
+modulate = Color(0.7176471, 0.78039217, 0.8745098, 1)
+texture = ExtResource("2_bcliv")
+
+[node name="PlayerSpawn" parent="." index="3" unique_id=540999347]
+position = Vector2(588, 206)
+
+[node name="RoomWalls" parent="." index="5" unique_id=966759414]
+modulate = Color(0.7176546, 0.78082305, 0.8753073, 1)
+
+[node name="LevelName" parent="." index="6" unique_id=1524730433]
+text = "snowing"
+
+[node name="Spike" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="0" unique_id=1364346409 instance=ExtResource("3_yh327")]
+position = Vector2(-37, 248)
+
+[node name="Spike18" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="1" unique_id=712365590 instance=ExtResource("3_yh327")]
+position = Vector2(-87, -142)
+
+[node name="Spike19" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="2" unique_id=340157435 instance=ExtResource("3_yh327")]
+position = Vector2(-420, -191)
+
+[node name="Spike2" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="3" unique_id=1602729443 instance=ExtResource("3_yh327")]
+position = Vector2(-260, 191)
+
+[node name="Spike3" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="4" unique_id=1344328379 instance=ExtResource("3_yh327")]
+position = Vector2(-506, 144)
+
+[node name="Spike4" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="5" unique_id=334669569 instance=ExtResource("3_yh327")]
+position = Vector2(51, 280)
+
+[node name="Spike5" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="6" unique_id=1077950008 instance=ExtResource("3_yh327")]
+position = Vector2(12, 282)
+
+[node name="Spike6" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="7" unique_id=606990095 instance=ExtResource("3_yh327")]
+position = Vector2(-92, 288)
+
+[node name="Spike7" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="8" unique_id=2054760137 instance=ExtResource("3_yh327")]
+position = Vector2(-144, 289)
+
+[node name="Spike8" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="9" unique_id=981661776 instance=ExtResource("3_yh327")]
+position = Vector2(-197, 287)
+
+[node name="Spike9" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="10" unique_id=600081036 instance=ExtResource("3_yh327")]
+position = Vector2(-250, 289)
+
+[node name="Spike10" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="11" unique_id=418430212 instance=ExtResource("3_yh327")]
+position = Vector2(-301, 290)
+
+[node name="Spike11" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="12" unique_id=179159183 instance=ExtResource("3_yh327")]
+position = Vector2(-354, 292)
+
+[node name="Spike12" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="13" unique_id=1568308344 instance=ExtResource("3_yh327")]
+position = Vector2(-408, 288)
+
+[node name="Spike13" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="14" unique_id=1352274151 instance=ExtResource("3_yh327")]
+position = Vector2(-462, 284)
+
+[node name="Spike14" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="15" unique_id=654874410 instance=ExtResource("3_yh327")]
+position = Vector2(-508, 283)
+
+[node name="Spike15" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="16" unique_id=1085423603 instance=ExtResource("3_yh327")]
+position = Vector2(-563, 283)
+
+[node name="Spike16" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="17" unique_id=1361602521 instance=ExtResource("3_yh327")]
+position = Vector2(-620, 284)
+
+[node name="Spike17" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="18" unique_id=1396897139 instance=ExtResource("3_yh327")]
+position = Vector2(-672, 283)
+
+[node name="NinePatchRect" type="NinePatchRect" parent="BackgroundAssets" parent_id_path=PackedInt32Array(764762599) index="0" unique_id=1642285778]
+modulate = Color(0.5084645, 0.6034114, 0.7482733, 1)
+offset_left = 92.0
+offset_top = -119.0
+offset_right = 391.0
+offset_bottom = 219.0
+texture = ExtResource("4_j4d1c")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="ExitDoor" type="Sprite2D" parent="BackgroundAssets" parent_id_path=PackedInt32Array(764762599) index="1" unique_id=114111734]
+position = Vector2(260, -268)
+texture = ExtResource("5_w4fkb")
+
+[node name="Present" type="Sprite2D" parent="BackgroundAssets" parent_id_path=PackedInt32Array(764762599) index="2" unique_id=1713889125]
+position = Vector2(621, 283)
+texture = ExtResource("6_w4fkb")
+
+[node name="Present2" type="Sprite2D" parent="BackgroundAssets" parent_id_path=PackedInt32Array(764762599) index="3" unique_id=1643027815]
+position = Vector2(154, 171)
+texture = ExtResource("6_w4fkb")
+
+[node name="Present3" type="Sprite2D" parent="BackgroundAssets" parent_id_path=PackedInt32Array(764762599) index="4" unique_id=710544683]
+position = Vector2(-21, -155)
+texture = ExtResource("6_w4fkb")
+
+[node name="Present4" type="Sprite2D" parent="BackgroundAssets" parent_id_path=PackedInt32Array(764762599) index="5" unique_id=185267069]
+position = Vector2(-643, -132)
+texture = ExtResource("6_w4fkb")
+
+[node name="Ladder" parent="LevelObjects" parent_id_path=PackedInt32Array(786930603) index="0" unique_id=917748143 instance=ExtResource("6_mm72h")]
+offset_left = -678.0
+offset_top = -102.0
+offset_right = -614.0
+offset_bottom = 312.0
+
+[node name="StaticBody2D" type="StaticBody2D" parent="LevelObjects/Ladder" index="0" unique_id=1079286455]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LevelObjects/Ladder/StaticBody2D" index="0" unique_id=1396732069]
+position = Vector2(32, 5)
+shape = SubResource("RectangleShape2D_bjo2b")
+one_way_collision = true
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="LevelObjects/Ladder/StaticBody2D" index="1" unique_id=65095562]
+position = Vector2(32, 36)
+shape = SubResource("RectangleShape2D_bjo2b")
+one_way_collision = true
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="LevelObjects/Ladder/StaticBody2D" index="2" unique_id=375421815]
+position = Vector2(32, 69)
+shape = SubResource("RectangleShape2D_bjo2b")
+one_way_collision = true
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="LevelObjects/Ladder/StaticBody2D" index="3" unique_id=213533658]
+position = Vector2(32, 100)
+shape = SubResource("RectangleShape2D_bjo2b")
+one_way_collision = true
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="LevelObjects/Ladder/StaticBody2D" index="4" unique_id=1827855850]
+position = Vector2(32, 133)
+shape = SubResource("RectangleShape2D_bjo2b")
+one_way_collision = true
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="LevelObjects/Ladder/StaticBody2D" index="5" unique_id=845089498]
+position = Vector2(32, 165)
+shape = SubResource("RectangleShape2D_bjo2b")
+one_way_collision = true
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="LevelObjects/Ladder/StaticBody2D" index="6" unique_id=1742639655]
+position = Vector2(32, 196)
+shape = SubResource("RectangleShape2D_bjo2b")
+one_way_collision = true
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="LevelObjects/Ladder/StaticBody2D" index="7" unique_id=22392941]
+position = Vector2(32, 229)
+shape = SubResource("RectangleShape2D_bjo2b")
+one_way_collision = true
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="LevelObjects/Ladder/StaticBody2D" index="8" unique_id=780312841]
+position = Vector2(32, 260)
+shape = SubResource("RectangleShape2D_bjo2b")
+one_way_collision = true
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="LevelObjects/Ladder/StaticBody2D" index="9" unique_id=1068767558]
+position = Vector2(32, 292)
+shape = SubResource("RectangleShape2D_bjo2b")
+one_way_collision = true
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="LevelObjects/Ladder/StaticBody2D" index="10" unique_id=289066719]
+position = Vector2(33, 325)
+shape = SubResource("RectangleShape2D_bjo2b")
+one_way_collision = true
+
+[node name="CollisionShape2D12" type="CollisionShape2D" parent="LevelObjects/Ladder/StaticBody2D" index="11" unique_id=1645651139]
+position = Vector2(33, 356)
+shape = SubResource("RectangleShape2D_bjo2b")
+one_way_collision = true
+
+[node name="CollisionShape2D13" type="CollisionShape2D" parent="LevelObjects/Ladder/StaticBody2D" index="12" unique_id=1740239248]
+position = Vector2(33, 389)
+shape = SubResource("RectangleShape2D_bjo2b")
+one_way_collision = true
+
+[node name="Ground" parent="Grounds" parent_id_path=PackedInt32Array(2112518072) index="0" unique_id=1817646305 instance=ExtResource("7_52pw6")]
+modulate = Color(0.6065595, 0.68966204, 0.81435424, 1)
+offset_left = 77.0
+offset_top = 193.0
+offset_right = 422.0
+offset_bottom = 327.0
+
+[node name="Ground6" parent="Grounds" parent_id_path=PackedInt32Array(2112518072) index="1" unique_id=508984869 instance=ExtResource("7_52pw6")]
+modulate = Color(0.6065595, 0.68966204, 0.81435424, 1)
+offset_left = 66.0
+offset_top = -190.0
+offset_right = 411.0
+offset_bottom = -87.0
+
+[node name="Ground2" parent="Grounds" parent_id_path=PackedInt32Array(2112518072) index="2" unique_id=1641762418 instance=ExtResource("7_52pw6")]
+modulate = Color(0.6065595, 0.68966204, 0.81435424, 1)
+offset_left = -79.0
+offset_top = 266.0
+offset_right = 2.0
+offset_bottom = 335.0
+
+[node name="Ground3" parent="Grounds" parent_id_path=PackedInt32Array(2112518072) index="3" unique_id=1285465208 instance=ExtResource("7_52pw6")]
+modulate = Color(0.6065595, 0.68966204, 0.81435424, 1)
+offset_left = -302.0
+offset_top = 209.0
+offset_right = -221.0
+offset_bottom = 278.0
+
+[node name="Ground4" parent="Grounds" parent_id_path=PackedInt32Array(2112518072) index="4" unique_id=1984022511 instance=ExtResource("7_52pw6")]
+modulate = Color(0.6065595, 0.68966204, 0.81435424, 1)
+offset_left = -537.0
+offset_top = -175.0
+offset_right = -266.0
+offset_bottom = -106.0
+
+[node name="Ground5" parent="Grounds" parent_id_path=PackedInt32Array(2112518072) index="5" unique_id=590684936 instance=ExtResource("7_52pw6")]
+modulate = Color(0.6065595, 0.68966204, 0.81435424, 1)
+offset_left = -219.0
+offset_top = -138.0
+offset_right = 52.0
+offset_bottom = -69.0
+
+[node name="Snow" type="CanvasGroup" parent="." index="12" unique_id=876474250]
+
+[node name="Snow" type="Sprite2D" parent="Snow" index="0" unique_id=1351729948]
+position = Vector2(41, 310)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow48" type="Sprite2D" parent="Snow" index="1" unique_id=1876008737]
+position = Vector2(-188, -128)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow49" type="Sprite2D" parent="Snow" index="2" unique_id=629430721]
+position = Vector2(-134, -129)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow50" type="Sprite2D" parent="Snow" index="3" unique_id=484737381]
+position = Vector2(-96, -129)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow51" type="Sprite2D" parent="Snow" index="4" unique_id=1834325753]
+position = Vector2(-56, -131)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow52" type="Sprite2D" parent="Snow" index="5" unique_id=2061414084]
+position = Vector2(-15, -129)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow53" type="Sprite2D" parent="Snow" index="6" unique_id=969477370]
+position = Vector2(17, -127)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow54" type="Sprite2D" parent="Snow" index="7" unique_id=1105938388]
+position = Vector2(-304, -167)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow55" type="Sprite2D" parent="Snow" index="8" unique_id=1953367741]
+position = Vector2(-358, -166)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow56" type="Sprite2D" parent="Snow" index="9" unique_id=356930437]
+position = Vector2(-409, -170)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow57" type="Sprite2D" parent="Snow" index="10" unique_id=502190391]
+position = Vector2(-445, -165)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow58" type="Sprite2D" parent="Snow" index="11" unique_id=910571325]
+position = Vector2(-491, -166)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow59" type="Sprite2D" parent="Snow" index="12" unique_id=1344287970]
+position = Vector2(-512, -165)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow47" type="Sprite2D" parent="Snow" index="13" unique_id=2034179040]
+position = Vector2(-646, -99)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow35" type="Sprite2D" parent="Snow" index="14" unique_id=1235806535]
+position = Vector2(-40, 276)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow36" type="Sprite2D" parent="Snow" index="15" unique_id=2095623250]
+position = Vector2(-263, 222)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow37" type="Sprite2D" parent="Snow" index="16" unique_id=736142948]
+position = Vector2(-506, 177)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow38" type="Sprite2D" parent="Snow" index="17" unique_id=939375027]
+position = Vector2(103, -182)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow39" type="Sprite2D" parent="Snow" index="18" unique_id=1791051359]
+position = Vector2(140, -183)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow40" type="Sprite2D" parent="Snow" index="19" unique_id=404603347]
+position = Vector2(176, -188)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow41" type="Sprite2D" parent="Snow" index="20" unique_id=1564093050]
+position = Vector2(219, -186)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow42" type="Sprite2D" parent="Snow" index="21" unique_id=1351551253]
+position = Vector2(260, -187)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow43" type="Sprite2D" parent="Snow" index="22" unique_id=796647185]
+position = Vector2(303, -188)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow44" type="Sprite2D" parent="Snow" index="23" unique_id=1275835181]
+position = Vector2(335, -182)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow45" type="Sprite2D" parent="Snow" index="24" unique_id=768333560]
+position = Vector2(367, -186)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow46" type="Sprite2D" parent="Snow" index="25" unique_id=542019929]
+position = Vector2(399, -185)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow2" type="Sprite2D" parent="Snow" index="26" unique_id=66075155]
+position = Vector2(81, 310)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow3" type="Sprite2D" parent="Snow" index="27" unique_id=1637304849]
+position = Vector2(129, 310)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow4" type="Sprite2D" parent="Snow" index="28" unique_id=139547246]
+position = Vector2(174, 310)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow5" type="Sprite2D" parent="Snow" index="29" unique_id=913029689]
+position = Vector2(222, 310)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow6" type="Sprite2D" parent="Snow" index="30" unique_id=1729248930]
+position = Vector2(268, 310)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow7" type="Sprite2D" parent="Snow" index="31" unique_id=1414628228]
+position = Vector2(322, 308)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow8" type="Sprite2D" parent="Snow" index="32" unique_id=7767487]
+position = Vector2(367, 308)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow9" type="Sprite2D" parent="Snow" index="33" unique_id=562380572]
+position = Vector2(395, 312)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow10" type="Sprite2D" parent="Snow" index="34" unique_id=1176997705]
+position = Vector2(438, 310)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow11" type="Sprite2D" parent="Snow" index="35" unique_id=411971351]
+position = Vector2(477, 309)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow12" type="Sprite2D" parent="Snow" index="36" unique_id=335835935]
+position = Vector2(523, 311)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow13" type="Sprite2D" parent="Snow" index="37" unique_id=125620151]
+position = Vector2(572, 313)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow14" type="Sprite2D" parent="Snow" index="38" unique_id=739317653]
+position = Vector2(572, 313)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow15" type="Sprite2D" parent="Snow" index="39" unique_id=665909927]
+position = Vector2(622, 313)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow16" type="Sprite2D" parent="Snow" index="40" unique_id=305426991]
+position = Vector2(676, 312)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow17" type="Sprite2D" parent="Snow" index="41" unique_id=388675904]
+position = Vector2(707, 315)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow18" type="Sprite2D" parent="Snow" index="42" unique_id=1880473072]
+position = Vector2(-690, 310)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow19" type="Sprite2D" parent="Snow" index="43" unique_id=1041962909]
+position = Vector2(-650, 310)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow20" type="Sprite2D" parent="Snow" index="44" unique_id=2060277402]
+position = Vector2(-602, 310)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow21" type="Sprite2D" parent="Snow" index="45" unique_id=477643274]
+position = Vector2(-557, 310)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow22" type="Sprite2D" parent="Snow" index="46" unique_id=1443154191]
+position = Vector2(-509, 310)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow23" type="Sprite2D" parent="Snow" index="47" unique_id=1625429790]
+position = Vector2(-463, 310)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow24" type="Sprite2D" parent="Snow" index="48" unique_id=1405900996]
+position = Vector2(-409, 308)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow25" type="Sprite2D" parent="Snow" index="49" unique_id=1270963556]
+position = Vector2(-364, 308)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow26" type="Sprite2D" parent="Snow" index="50" unique_id=665455613]
+position = Vector2(-336, 312)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow27" type="Sprite2D" parent="Snow" index="51" unique_id=940450018]
+position = Vector2(-293, 310)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow28" type="Sprite2D" parent="Snow" index="52" unique_id=1560763883]
+position = Vector2(-254, 309)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow29" type="Sprite2D" parent="Snow" index="53" unique_id=734939445]
+position = Vector2(-208, 311)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow30" type="Sprite2D" parent="Snow" index="54" unique_id=676331072]
+position = Vector2(-159, 313)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow31" type="Sprite2D" parent="Snow" index="55" unique_id=1147104856]
+position = Vector2(-159, 313)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow32" type="Sprite2D" parent="Snow" index="56" unique_id=635262108]
+position = Vector2(-109, 313)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow33" type="Sprite2D" parent="Snow" index="57" unique_id=1483540826]
+position = Vector2(-55, 312)
+texture = ExtResource("8_b2hcw")
+
+[node name="Snow34" type="Sprite2D" parent="Snow" index="58" unique_id=15152936]
+position = Vector2(-16, 315)
+texture = ExtResource("8_b2hcw")
+
+[node name="Ground4" parent="." index="13" unique_id=154729619 instance=ExtResource("7_52pw6")]
+modulate = Color(0.6065595, 0.68966204, 0.81435424, 1)
+offset_left = -548.0
+offset_top = 162.0
+offset_right = -467.0
+offset_bottom = 231.0
+
+[node name="NextRoom" parent="." index="14" unique_id=393982449 instance=ExtResource("9_sq3ev")]
+position = Vector2(288, -271)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NextRoom" index="0" unique_id=1079955862]
+position = Vector2(20.5, -7)
+shape = SubResource("RectangleShape2D_gqvuy")
+
+[node name="ObjectSpawner" parent="." index="15" unique_id=577679724 node_paths=PackedStringArray("spawn_position") instance=ExtResource("10_j4d1c")]
+position = Vector2(-5, -542)
+time = 0.9
+spawn_position = [NodePath("Marker2D"), NodePath("Marker2D2"), NodePath("Marker2D3"), NodePath("Marker2D4"), NodePath("Marker2D5"), NodePath("Marker2D6"), NodePath("Marker2D7"), NodePath("Marker2D8"), NodePath("Marker2D9"), NodePath("Marker2D10"), NodePath("Marker2D11"), null, null, null, null, null, null, null]
+object_to_spawn = "res://room_assets/snowflake/snowflake.tscn"
+
+[node name="Marker2D" type="Marker2D" parent="ObjectSpawner" index="1" unique_id=486477830]
+position = Vector2(-664, 25)
+
+[node name="Marker2D2" type="Marker2D" parent="ObjectSpawner" index="2" unique_id=2026581318]
+position = Vector2(-515, 54)
+
+[node name="Marker2D3" type="Marker2D" parent="ObjectSpawner" index="3" unique_id=1309736378]
+position = Vector2(-406, 25)
+
+[node name="Marker2D4" type="Marker2D" parent="ObjectSpawner" index="4" unique_id=1886679076]
+position = Vector2(-608, 52)
+
+[node name="Marker2D5" type="Marker2D" parent="ObjectSpawner" index="5" unique_id=1457211573]
+position = Vector2(-371, 65)
+
+[node name="Marker2D6" type="Marker2D" parent="ObjectSpawner" index="6" unique_id=486225850]
+position = Vector2(-298, 38)
+
+[node name="Marker2D7" type="Marker2D" parent="ObjectSpawner" index="7" unique_id=1920474432]
+position = Vector2(-213, 66)
+
+[node name="Marker2D8" type="Marker2D" parent="ObjectSpawner" index="8" unique_id=758105415]
+position = Vector2(-145, 34)
+
+[node name="Marker2D9" type="Marker2D" parent="ObjectSpawner" index="9" unique_id=1167380277]
+position = Vector2(-74, 75)
+
+[node name="Marker2D10" type="Marker2D" parent="ObjectSpawner" index="10" unique_id=2019020368]
+position = Vector2(11, 44)
+
+[node name="Marker2D11" type="Marker2D" parent="ObjectSpawner" index="11" unique_id=1334172306]
+position = Vector2(82, 73)

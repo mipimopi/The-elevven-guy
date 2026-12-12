@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cs33x74s1qkqy"]
+
+[ext_resource type="PackedScene" uid="uid://m43xdncq4jab" path="res://main_menu.tscn" id="1_80nbo"]
+
+[node name="Game" type="Node2D" unique_id=1331540277]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1509958572]
+zoom = Vector2(1.27, 1.27)
+
+[node name="MainMenu" parent="." unique_id=1759087474 instance=ExtResource("1_80nbo")]

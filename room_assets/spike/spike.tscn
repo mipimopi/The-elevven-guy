@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cspcxu1q5r6c6"]
+
+[ext_resource type="Script" uid="uid://cn4s76tih4xdg" path="res://room_assets/spike/spike.gd" id="1_w0ld0"]
+[ext_resource type="Texture2D" uid="uid://by4g5cviers37" path="res://assets/spike.png" id="2_yfgcl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a1yld"]
+size = Vector2(35, 38)
+
+[node name="Spike" type="Area2D" unique_id=1364346409]
+script = ExtResource("1_w0ld0")
+
+[node name="Spike" type="Sprite2D" parent="." unique_id=5626868]
+z_index = -1
+texture = ExtResource("2_yfgcl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1109554905]
+position = Vector2(-0.5, 12)
+shape = SubResource("RectangleShape2D_a1yld")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

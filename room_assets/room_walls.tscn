@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://cbeawgvp651t7"]
+
+[ext_resource type="Texture2D" uid="uid://baecbwxsrw1lq" path="res://assets/gorund_wall.png" id="1_s8paw"]
+
+[node name="RoomWalls" type="CanvasModulate" unique_id=966759414]
+
+[node name="Ground2" type="TextureRect" parent="." unique_id=1916873381]
+offset_left = -706.0
+offset_top = -628.0005
+offset_right = 449.62646
+offset_bottom = -568.0005
+rotation = 1.5707964
+texture = ExtResource("1_s8paw")
+
+[node name="Ground3" type="TextureRect" parent="." unique_id=1841763516]
+offset_left = 704.0
+offset_top = 492.65723
+offset_right = 1774.033
+offset_bottom = 552.6572
+rotation = 4.712389
+texture = ExtResource("1_s8paw")
+stretch_mode = 1
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1823085797]
+offset_left = -779.0
+offset_top = 346.0
+offset_right = 784.0
+offset_bottom = 576.0
+
+[node name="Ground" type="TextureRect" parent="." unique_id=910598762]
+offset_left = -846.0
+offset_top = 304.0
+offset_right = 818.0
+offset_bottom = 364.0
+texture = ExtResource("1_s8paw")
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=551711381]
+offset_left = -779.0
+offset_top = -630.0
+offset_right = 784.0
+offset_bottom = -400.0
+
+[node name="Ground4" type="TextureRect" parent="." unique_id=815763641]
+offset_left = 795.0
+offset_top = -356.0
+offset_right = 2459.0
+offset_bottom = -296.0
+rotation = 3.1415927
+texture = ExtResource("1_s8paw")
+stretch_mode = 1
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=1099379966]
+offset_left = -1232.0
+offset_top = -633.0
+offset_right = -720.0
+offset_bottom = 576.0
+
+[node name="ColorRect4" type="ColorRect" parent="." unique_id=794962078]
+offset_left = 719.0
+offset_top = -633.0
+offset_right = 1231.0
+offset_bottom = 576.0

@@ -1,0 +1,225 @@
+[gd_scene format=3 uid="uid://cpethv5g32i6a"]
+
+[ext_resource type="Texture2D" uid="uid://dua4ecvaf07m0" path="res://assets/backgrounds/x.png" id="1_cc7l7"]
+[ext_resource type="Script" uid="uid://cyqskmmckvofu" path="res://background.gd" id="2_dphml"]
+[ext_resource type="PackedScene" uid="uid://d4nt6liu5dlgl" path="res://room_assets/player_spawn.tscn" id="2_n2rm1"]
+[ext_resource type="PackedScene" uid="uid://dlknu56c82bo6" path="res://room_assets/room_border.tscn" id="3_w4cg4"]
+[ext_resource type="PackedScene" uid="uid://dab5pfietl38y" path="res://room_assets/next_room/next_room.tscn" id="4_ilnpg"]
+[ext_resource type="Texture2D" uid="uid://d3vxpgjpba7ac" path="res://assets/exit_door.png" id="4_r18k3"]
+[ext_resource type="Texture2D" uid="uid://dlolx73arenol" path="res://assets/ground.png" id="4_v6lk3"]
+[ext_resource type="PackedScene" uid="uid://cbeawgvp651t7" path="res://room_assets/room_walls.tscn" id="4_w4cg4"]
+[ext_resource type="LabelSettings" uid="uid://b7kfff1akqti2" path="res://game_text.tres" id="5_ilnpg"]
+[ext_resource type="PackedScene" uid="uid://cspcxu1q5r6c6" path="res://room_assets/spike/spike.tscn" id="6_6436r"]
+[ext_resource type="Texture2D" uid="uid://bll45ce7atusg" path="res://assets/level1_background.png" id="7_17aq2"]
+[ext_resource type="Material" uid="uid://cnmd56eynnliv" path="res://materials/wobble_text.tres" id="7_mj763"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_mwb40"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_17aq2"]
+size = Vector2(56, 749)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6436r"]
+size = Vector2(142, 289)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r18k3"]
+size = Vector2(427, 70)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mj763"]
+size = Vector2(131, 33)
+
+[node name="Room1" type="Node2D" unique_id=1331540277]
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=411994510]
+z_index = -5
+offset_left = -814.0
+offset_top = -474.0
+offset_right = 784.0
+offset_bottom = 575.0
+color = Color(0.5625273, 0.6527638, 0.7878091, 1)
+
+[node name="Background" type="TextureRect" parent="." unique_id=1251948103]
+modulate = Color(0.52989304, 0.62384146, 0.766863, 1)
+z_index = -2
+material = ExtResource("7_mj763")
+offset_left = -1006.0
+offset_top = -617.0
+offset_right = 1113.0
+offset_bottom = 616.0
+texture = ExtResource("1_cc7l7")
+stretch_mode = 1
+script = ExtResource("2_dphml")
+movement_direction = Vector2(1, -1)
+movement_speed = 5.0
+
+[node name="RoomWalls" type="StaticBody2D" parent="." unique_id=1051841784]
+position = Vector2(-550, -209)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RoomWalls" unique_id=358025891]
+position = Vector2(550, 518)
+shape = SubResource("WorldBoundaryShape2D_mwb40")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="RoomWalls" unique_id=204459863]
+position = Vector2(-187, 152.5)
+shape = SubResource("RectangleShape2D_17aq2")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="RoomWalls" unique_id=2050813414]
+position = Vector2(1285, 152.5)
+shape = SubResource("RectangleShape2D_17aq2")
+
+[node name="PlayerSpawn" parent="." unique_id=540999347 instance=ExtResource("2_n2rm1")]
+position = Vector2(-650, 141)
+
+[node name="RoomBorder" parent="." unique_id=1207180836 instance=ExtResource("3_w4cg4")]
+z_index = 1
+
+[node name="NextRoom" parent="." unique_id=393982449 instance=ExtResource("4_ilnpg")]
+position = Vector2(627, 164)
+next_room = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NextRoom" unique_id=1377546392]
+position = Vector2(-1320, -436.5)
+shape = SubResource("RectangleShape2D_6436r")
+
+[node name="ExitDoor" type="Sprite2D" parent="." unique_id=2038929950]
+position = Vector2(-624, -203)
+texture = ExtResource("4_r18k3")
+
+[node name="Ground" type="NinePatchRect" parent="." unique_id=849700802]
+modulate = Color(0.2509804, 0.32941177, 0.44705883, 1)
+offset_left = -830.0
+offset_top = -137.0
+offset_right = -385.0
+offset_bottom = -41.0
+texture = ExtResource("4_v6lk3")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Ground" unique_id=1959297140]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground/StaticBody2D" unique_id=1924529497]
+position = Vector2(219.5, 45)
+shape = SubResource("RectangleShape2D_r18k3")
+
+[node name="Ground2" type="NinePatchRect" parent="." unique_id=866419626]
+modulate = Color(0.2509804, 0.32941177, 0.44705883, 1)
+offset_left = -268.0
+offset_top = -59.0
+offset_right = 177.0
+offset_bottom = 37.0
+texture = ExtResource("4_v6lk3")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Ground2" unique_id=1187218187]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground2/StaticBody2D" unique_id=611994208]
+position = Vector2(219.5, 45)
+shape = SubResource("RectangleShape2D_r18k3")
+
+[node name="Ground3" type="NinePatchRect" parent="." unique_id=1266302205]
+modulate = Color(0.2509804, 0.32941177, 0.44705883, 1)
+offset_left = 539.0
+offset_top = 173.0
+offset_right = 984.0
+offset_bottom = 269.0
+texture = ExtResource("4_v6lk3")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Ground3" unique_id=1498131898]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground3/StaticBody2D" unique_id=1884495066]
+position = Vector2(219.5, 51)
+shape = SubResource("RectangleShape2D_r18k3")
+
+[node name="Ground4" type="NinePatchRect" parent="." unique_id=116218319]
+modulate = Color(0.2509804, 0.32941177, 0.44705883, 1)
+offset_left = 200.0
+offset_top = 4.0
+offset_right = 348.0
+offset_bottom = 60.0
+texture = ExtResource("4_v6lk3")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Ground4" unique_id=1562128497]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground4/StaticBody2D" unique_id=1169353300]
+position = Vector2(71.5, 29.5)
+shape = SubResource("RectangleShape2D_mj763")
+
+[node name="Ground5" type="NinePatchRect" parent="." unique_id=1168244513]
+modulate = Color(0.2509804, 0.32941177, 0.44705883, 1)
+offset_left = 577.0
+offset_top = 79.0
+offset_right = 725.0
+offset_bottom = 135.0
+texture = ExtResource("4_v6lk3")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Ground5" unique_id=1551006438]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground5/StaticBody2D" unique_id=559429391]
+position = Vector2(71.5, 25)
+shape = SubResource("RectangleShape2D_mj763")
+
+[node name="RoomWalls2" parent="." unique_id=408399108 instance=ExtResource("4_w4cg4")]
+modulate = Color(0.2509804, 0.32941177, 0.44705883, 1)
+
+[node name="Label" type="Label" parent="." unique_id=388955205]
+texture_filter = 1
+texture_repeat = 1
+material = ExtResource("7_mj763")
+offset_left = -334.0
+offset_top = -355.0
+offset_right = 335.0
+offset_bottom = -283.0
+theme_override_font_sizes/font_size = 1
+text = "jumpy"
+label_settings = ExtResource("5_ilnpg")
+horizontal_alignment = 1
+
+[node name="Spike" parent="." unique_id=1364346409 instance=ExtResource("6_6436r")]
+position = Vector2(-298, 279)
+
+[node name="Spike5" parent="." unique_id=1110624246 instance=ExtResource("6_6436r")]
+position = Vector2(441, 279)
+
+[node name="Spike6" parent="." unique_id=1957688124 instance=ExtResource("6_6436r")]
+position = Vector2(242, -17)
+
+[node name="Spike7" parent="." unique_id=1174405664 instance=ExtResource("6_6436r")]
+position = Vector2(687, 55)
+
+[node name="Spike8" parent="." unique_id=960701341 instance=ExtResource("6_6436r")]
+position = Vector2(3, -83)
+
+[node name="Spike9" parent="." unique_id=270435136 instance=ExtResource("6_6436r")]
+position = Vector2(-59, -82)
+
+[node name="Spike10" parent="." unique_id=252019993 instance=ExtResource("6_6436r")]
+position = Vector2(-126, -84)
+
+[node name="Spike2" parent="." unique_id=1745467846 instance=ExtResource("6_6436r")]
+position = Vector2(-244, 279)
+
+[node name="Spike3" parent="." unique_id=61330814 instance=ExtResource("6_6436r")]
+position = Vector2(138, 279)
+
+[node name="Spike4" parent="." unique_id=263999391 instance=ExtResource("6_6436r")]
+position = Vector2(194, 279)
+
+[node name="Level1Background" type="Sprite2D" parent="." unique_id=558934210]
+z_index = -2
+texture = ExtResource("7_17aq2")

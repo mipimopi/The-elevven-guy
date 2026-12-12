@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://d4nt6liu5dlgl"]
+
+[node name="PlayerSpawn" type="Marker2D" unique_id=540999347 groups=["PlayerSpawn"]]

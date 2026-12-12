@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://db33etksgpde3"]
+
+[ext_resource type="Script" uid="uid://cn4s76tih4xdg" path="res://room_assets/spike/spike.gd" id="1_cit71"]
+
+[node name="KillBox" type="Area2D" unique_id=1475544910]
+script = ExtResource("1_cit71")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
