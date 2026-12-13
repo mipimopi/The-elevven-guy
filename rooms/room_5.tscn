@@ -494,7 +494,7 @@ shape = SubResource("RectangleShape2D_gqvuy")
 
 [node name="ObjectSpawner" parent="." index="15" unique_id=577679724 node_paths=PackedStringArray("spawn_position") instance=ExtResource("10_j4d1c")]
 position = Vector2(-5, -542)
-time = 0.9
+time = 0.7
 spawn_position = [NodePath("Marker2D"), NodePath("Marker2D2"), NodePath("Marker2D3"), NodePath("Marker2D4"), NodePath("Marker2D5"), NodePath("Marker2D6"), NodePath("Marker2D7"), NodePath("Marker2D8"), NodePath("Marker2D9"), NodePath("Marker2D10"), NodePath("Marker2D11"), null, null, null, null, null, null, null]
 object_to_spawn = "res://room_assets/snowflake/snowflake.tscn"
 

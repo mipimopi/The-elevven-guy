@@ -88,6 +88,8 @@ func play_sfx(sfx_name: String, pitch_variation: float = 0.0) -> void:
 	
 	var sfx_player := AudioStreamPlayer.new()
 	sfx_player.stream = load(sound_fx[sfx_name])
+	if sfx_name == "daeth":
+		sfx_player.volume_db = -10
 	
 	if pitch_variation > 0.0:
 		sfx_player.pitch_scale = randf_range(1.0 - pitch_variation, 1.0 + pitch_variation)

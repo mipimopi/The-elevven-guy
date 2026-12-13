@@ -8,16 +8,13 @@ var player
 const PLAYER_SCENE = "res://player.tscn"
 const ROOMS_FOLDER : Dictionary = {
 	1: "res://rooms/room_1.tscn",
-	2: "res://rooms/room_2.tscn",
-	3: "res://rooms/room_3.tscn",
-	4: "res://rooms/room_4.tscn",
-	5: "res://rooms/room_5.tscn",
-	6: "res://rooms/room_6.tscn",
-	7: "res://rooms/room_7.tscn",
-	8: "res://rooms/room_8.tscn",
-	9: "res://rooms/room_9.tscn",
-	10: "res://rooms/room_10.tscn",
-	11: "res://rooms/room_11.tscn",
+	2: "res://rooms/room_3.tscn",
+	3: "res://rooms/room_4.tscn",
+	4: "res://rooms/room_5.tscn",
+	5: "res://rooms/room_6.tscn",
+	6: "res://rooms/room_7.tscn",
+	7: "res://rooms/room_8.tscn",
+	8: "res://rooms/room_9.tscn",
 }
 
 func delete_objects_in_room():

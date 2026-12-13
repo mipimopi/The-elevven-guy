@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://g1squdy2kmcj"]
 
+[ext_resource type="Script" uid="uid://bce3vqpxxttl4" path="res://room_assets/broken_heart/broken_heart.gd" id="1_bkxjo"]
 [ext_resource type="Texture2D" uid="uid://b60qotb0o7su5" path="res://assets/broken heart.png" id="2_w3c2s"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_r2sag"]
@@ -28,6 +29,7 @@ animations = [{
 size = Vector2(42, 31)
 
 [node name="BrokenHeart" type="StaticBody2D" unique_id=350019001 groups=["LevelObjects"]]
+script = ExtResource("1_bkxjo")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1327875419]
 z_index = 11

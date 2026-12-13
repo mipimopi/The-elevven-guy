@@ -7,6 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://bopc460qh8gml" path="res://room_assets/ground/ground.tscn" id="5_7j5ef"]
 [ext_resource type="Texture2D" uid="uid://d3vxpgjpba7ac" path="res://assets/exit_door.png" id="6_sti2h"]
 [ext_resource type="PackedScene" uid="uid://dab5pfietl38y" path="res://room_assets/next_room/next_room.tscn" id="7_0v5my"]
+[ext_resource type="Material" uid="uid://cnmd56eynnliv" path="res://materials/wobble_text.tres" id="8_sti2h"]
+[ext_resource type="Texture2D" uid="uid://dy47e1tabqi0p" path="res://assets/help_text.png" id="9_0v5my"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_suwb7"]
 size = Vector2(55, 9)
@@ -250,3 +252,10 @@ next_room = 4
 [node name="CollisionShape2D" type="CollisionShape2D" parent="NextRoom" index="0" unique_id=1787024327]
 position = Vector2(8, -40)
 shape = SubResource("RectangleShape2D_52qvr")
+
+[node name="HelpText" type="Sprite2D" parent="." index="14" unique_id=2053125225]
+modulate = Color(0.6570052, 0.4825675, 0.17247498, 1)
+material = ExtResource("8_sti2h")
+position = Vector2(-137, 201)
+scale = Vector2(0.60672504, 0.6067251)
+texture = ExtResource("9_0v5my")

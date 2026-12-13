@@ -7,32 +7,32 @@ var count: Dictionary = {
 	"Jumps": {
 		"value": 0,
 		"resettable": true,
-		"levels": [1, 2,8,6,7]
+		"levels": [1,7,5,6]
 	},
 	"Time": {
 		"value": 0.0,
 		"resettable": true,
-		"levels": [4,7]
+		"levels": [3,6]
 	},
 	"Deaths": {
 		"value": 0,
 		"resettable": false,
-		"levels": [2,8]
+		"levels": [7]
 	},
 	"Coins": {
 		"value": 0,
 		"resettable": true,
-		"levels": [3,8,7]
+		"levels": [2,7,6]
 	},
 	"Snow": {
 		"value": 0,
 		"resettable": true,
-		"levels": [5,8]
+		"levels": [4,7]
 	},
 	"Buttons": {
 		"value": 0,
 		"resettable": true,
-		"levels": [6]
+		"levels": [5]
 	},
 }
 

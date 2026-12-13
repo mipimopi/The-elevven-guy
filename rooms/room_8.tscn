@@ -12,12 +12,13 @@
 [ext_resource type="Texture2D" uid="uid://daodcqqr1diy6" path="res://assets/snow.png" id="10_4ms7w"]
 [ext_resource type="PackedScene" uid="uid://dab5pfietl38y" path="res://room_assets/next_room/next_room.tscn" id="10_d4drn"]
 [ext_resource type="PackedScene" uid="uid://cor6nyleu2i1t" path="res://room_assets/objectSpawn/object_spawner.tscn" id="11_d4drn"]
+[ext_resource type="Texture2D" uid="uid://bpmn6rq21r1v6" path="res://assets/qtip.png" id="13_ct1kp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4ms7w"]
 size = Vector2(508, 13.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sfv7d"]
-size = Vector2(62, 11)
+size = Vector2(79, 11)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_br6qf"]
 size = Vector2(50, 10)
@@ -156,8 +157,8 @@ shape = SubResource("RectangleShape2D_4ms7w")
 position = Vector2(1, 287)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Spikes/KillBox2" index="0" unique_id=1102128716]
-position = Vector2(-200, -249.5)
-rotation = 3.1415927
+position = Vector2(-208.5, -249.5)
+rotation = -3.1415925
 shape = SubResource("RectangleShape2D_sfv7d")
 one_way_collision = true
 one_way_collision_margin = 5.4
@@ -170,7 +171,7 @@ texture = ExtResource("3_p88ht")
 
 [node name="Spike3" type="Sprite2D" parent="Spikes" parent_id_path=PackedInt32Array(223214695) index="29" unique_id=152872618]
 z_index = -1
-position = Vector2(-198, 19)
+position = Vector2(-216, 19)
 rotation = -1.5707964
 texture = ExtResource("3_p88ht")
 
@@ -309,7 +310,7 @@ offset_bottom = 396.0
 
 [node name="Ground5" parent="Grounds" parent_id_path=PackedInt32Array(2112518072) index="3" unique_id=1781971107 instance=ExtResource("4_py5ww")]
 modulate = Color(0.85, 0.3315, 0.4092748, 1)
-offset_left = -180.0
+offset_left = -203.0
 offset_top = -23.0
 offset_right = 221.0
 offset_bottom = 60.0
@@ -445,47 +446,51 @@ texture = ExtResource("10_4ms7w")
 position = Vector2(-815, 256)
 texture = ExtResource("10_4ms7w")
 
-[node name="Snow70" type="Sprite2D" parent="Snow" index="18" unique_id=352573707]
+[node name="Snow81" type="Sprite2D" parent="Snow" index="18" unique_id=1744542434]
+position = Vector2(-842, 256)
+texture = ExtResource("10_4ms7w")
+
+[node name="Snow70" type="Sprite2D" parent="Snow" index="19" unique_id=352573707]
 position = Vector2(-971, 232)
 texture = ExtResource("10_4ms7w")
 
-[node name="Snow71" type="Sprite2D" parent="Snow" index="19" unique_id=817217974]
+[node name="Snow71" type="Sprite2D" parent="Snow" index="20" unique_id=817217974]
 position = Vector2(-1029, 200)
 texture = ExtResource("10_4ms7w")
 
-[node name="Snow72" type="Sprite2D" parent="Snow" index="20" unique_id=1810485027]
+[node name="Snow72" type="Sprite2D" parent="Snow" index="21" unique_id=1810485027]
 position = Vector2(-1096, 100)
 texture = ExtResource("10_4ms7w")
 
-[node name="Snow73" type="Sprite2D" parent="Snow" index="21" unique_id=1539713797]
+[node name="Snow73" type="Sprite2D" parent="Snow" index="22" unique_id=1539713797]
 position = Vector2(-1160, 122)
 texture = ExtResource("10_4ms7w")
 
-[node name="Snow74" type="Sprite2D" parent="Snow" index="22" unique_id=280043038]
+[node name="Snow74" type="Sprite2D" parent="Snow" index="23" unique_id=280043038]
 position = Vector2(-1223, 135)
 texture = ExtResource("10_4ms7w")
 
-[node name="Snow75" type="Sprite2D" parent="Snow" index="23" unique_id=1240062230]
+[node name="Snow75" type="Sprite2D" parent="Snow" index="24" unique_id=1240062230]
 position = Vector2(-1284, 490)
 texture = ExtResource("10_4ms7w")
 
-[node name="Snow76" type="Sprite2D" parent="Snow" index="24" unique_id=1653577772]
+[node name="Snow76" type="Sprite2D" parent="Snow" index="25" unique_id=1653577772]
 position = Vector2(-994, 498)
 texture = ExtResource("10_4ms7w")
 
-[node name="Snow77" type="Sprite2D" parent="Snow" index="25" unique_id=1073499618]
+[node name="Snow77" type="Sprite2D" parent="Snow" index="26" unique_id=1073499618]
 position = Vector2(-943, 496)
 texture = ExtResource("10_4ms7w")
 
-[node name="Snow78" type="Sprite2D" parent="Snow" index="26" unique_id=291485129]
+[node name="Snow78" type="Sprite2D" parent="Snow" index="27" unique_id=291485129]
 position = Vector2(-894, 496)
 texture = ExtResource("10_4ms7w")
 
-[node name="Snow79" type="Sprite2D" parent="Snow" index="27" unique_id=939282967]
+[node name="Snow79" type="Sprite2D" parent="Snow" index="28" unique_id=939282967]
 position = Vector2(-851, 496)
 texture = ExtResource("10_4ms7w")
 
-[node name="Snow80" type="Sprite2D" parent="Snow" index="28" unique_id=1930536252]
+[node name="Snow80" type="Sprite2D" parent="Snow" index="29" unique_id=1930536252]
 position = Vector2(-821, 499)
 texture = ExtResource("10_4ms7w")
 
@@ -499,7 +504,7 @@ shape = SubResource("RectangleShape2D_6ts2d")
 
 [node name="ObjectSpawner" parent="." index="14" unique_id=577679724 node_paths=PackedStringArray("spawn_position") instance=ExtResource("11_d4drn")]
 position = Vector2(-5, -542)
-time = 1.0
+time = 0.55
 spawn_position = [NodePath("Marker2D"), NodePath("Marker2D2"), NodePath("Marker2D3"), NodePath("Marker2D4"), NodePath("Marker2D5"), NodePath("Marker2D6"), NodePath("Marker2D7"), NodePath("Marker2D8"), NodePath("Marker2D9"), NodePath("Marker2D10"), NodePath("Marker2D11"), null, null, null, null, null, null, null]
 object_to_spawn = "res://room_assets/snowflake/snowflake.tscn"
 
@@ -535,3 +540,9 @@ position = Vector2(111, 43)
 
 [node name="Marker2D11" type="Marker2D" parent="ObjectSpawner" index="11" unique_id=654666828]
 position = Vector2(275, 43)
+
+[node name="Qtip" type="Sprite2D" parent="." index="15" unique_id=228973962]
+modulate = Color(0.680681, 0, 0.22516695, 1)
+position = Vector2(18, 363)
+scale = Vector2(1, 0.9166667)
+texture = ExtResource("13_ct1kp")

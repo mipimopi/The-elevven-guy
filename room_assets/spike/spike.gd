@@ -12,5 +12,5 @@ func _on_body_entered(body: Node2D) -> void:
 			CS.reset()
 			body.death()
 			body.dead = true
-			await  get_tree().create_timer(0.3).timeout # wait for some time
+			await  get_tree().create_timer(0.1).timeout # wait for some time
 			RoomSwitcher.switch_room(RoomSwitcher.current_room)

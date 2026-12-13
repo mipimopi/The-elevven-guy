@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cqjaju8of1ow5"]
 
 [ext_resource type="PackedScene" uid="uid://lqci0e5o73un" path="res://rooms/room_template.tscn" id="1_amktb"]
+[ext_resource type="Texture2D" uid="uid://ct4sg1idcmi1n" path="res://assets/backgrounds/propeler.png" id="2_ocrvv"]
 [ext_resource type="Material" uid="uid://cnmd56eynnliv" path="res://materials/wobble_text.tres" id="2_raw8r"]
 [ext_resource type="LabelSettings" uid="uid://b7kfff1akqti2" path="res://game_text.tres" id="3_c3lxf"]
 [ext_resource type="Texture2D" uid="uid://bruxl6n7686hd" path="res://assets/present.png" id="4_2wo5j"]
@@ -9,6 +10,9 @@
 [ext_resource type="Texture2D" uid="uid://drvk8iv075erb" path="res://doge games icon.png" id="7_tx2dk"]
 
 [node name="Room9" unique_id=662420718 instance=ExtResource("1_amktb")]
+
+[node name="Background" parent="." index="1" unique_id=493383117]
+texture = ExtResource("2_ocrvv")
 
 [node name="PlayerSpawn" parent="." index="3" unique_id=540999347]
 position = Vector2(2, 139)

@@ -7,14 +7,13 @@ extends Node2D
 
 var level_names = {
 	1 : "jumpy",
-	2 : "brigde",
-	3 : "money",
-	4 : "speedy",
-	5 : "snowing",
-	6 : "press the buttons",
-	7 : "speedy 2",
-	8 : "final challenge",
-	9 : "the end"
+	2 : "money",
+	3 : "speedy",
+	4 : "snowing",
+	5 : "press the buttons",
+	6 : "speedy 2",
+	7 : "final challenge",
+	8 : "the end"
 }
 
 func _ready():
@@ -28,7 +27,7 @@ func to_scene(time: float) -> void:
 	var level_name = level_names[level_number]
 	
 	%LblNext.text = level_name
-	%LblLevel.text = str(level_number) + "/9"
+	%LblLevel.text = str(level_number) + "/8"
 	await Transition.transition_out(time)
 	await text_in_animation()
 	

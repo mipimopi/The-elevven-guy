@@ -26,6 +26,26 @@ func _physics_process(delta: float) -> void:
 				Music.play_sfx("daeth",.05)
 				RoomSwitcher.switch_room(RoomSwitcher.current_room)
 				CS.reset()
+			elif Input.is_action_just_pressed("rewind"):
+				print("CCCCCC")
+				Music.play_sfx("daeth",.05)
+				var current_best = 0
+				var best_object = null
+
+				for object in get_tree().get_nodes_in_group("LevelObjects"):
+					print("BBBBBBB")
+					if "current_heart" in object:
+						print("DDDDDD")
+						if object.current_heart > current_best:
+							current_best = object.current_heart
+							best_object = object
+				if best_object != null:
+					print("Best object is: ", best_object.name, " with ", current_best)
+					RoomSwitcher.switch_room(RoomSwitcher.current_room)
+					CS.add("Deaths",-1)
+					best_object.queue_free()
+					CS.reset()
+				dead = true
 		
 		if Input.is_action_pressed("jump") and is_on_floor():
 			animated_sprite_2d.play("jump")
